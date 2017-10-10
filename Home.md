@@ -1,5 +1,4 @@
 # ParkMaster: detecting cars using a Viola-Jones cascade classifier
-(_PAGE UNDER CONSTRUCTION_)
 
 ParkMaster[3] is an edge-based system for detecting parking spaces on the road (parallel to the road) using video analytics on the smartphone. In order to estimate the parking space availability, ParkMaster uses a cascade classifier (Viola-Jones)[1,2] to detect parked cars (on the phone) while the user is driving. Afterwards, ParkMaster counts the detected vehicles and then, by difference with the spots the road can host, it computes the number of parking spots that are still free.
 
