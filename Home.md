@@ -5,7 +5,7 @@ ParkMaster[3] is an edge-based system for detecting parking spaces on the road (
 
 Here we publish the Viola-Jones classifier that we used for car detection on the phone (for OpenCV 2.4) and the dataset we created to train such a classifier. If you are interested in having more details about ParkMaster, you can check the paper published at the second ACM/IEEE Symposium on Edge Computing (SEC 2017) with the title “ParkMaster: An in-vehicle, edge-based video analytics service for detecting open parking spaces in urban environments”[3].
 
-You are more than welcome to use our classifier or our dataset. If you do, please cite our paper “**ParkMaster: An in-vehicle, edge-based video analytics service for detecting open parking spaces in urban environments**”[3]. Thank you!
+You are more than welcome to use our classifier or our dataset. If you do, please cite our paper “**[ParkMaster: An in-vehicle, edge-based video analytics service for detecting open parking spaces in urban environments](https://pdfs.semanticscholar.org/1b1a/c84a90c66f94ccf9cdab833fcdd2bd85af79.pdf)**”[3]. Thank you!
 
 
 ## Viola-Jones classifier
