@@ -64,4 +64,4 @@ ParkMaster is one of the several projects we have been working on over the years
 
 [2] P.Viola,M.Jones. Rapid object detection using a boosted cascade of simple features. Proc. of IEEE Conf. CVPR, vol. 1, I–511. IEEE, 2001.
 
-[3] G. Grassi, P. Bahl, K. Jamieson, G. Pau.  ParkMaster: An in–vehicle, edge–based video analytics service for detecting open parking spaces in urban environments. Proc. of IEEE/ACM Symposium on Edge Computing (SEC 2017)
+[3] G. Grassi, P. Bahl, K. Jamieson, G. Pau.  ParkMaster: [An in–vehicle, edge–based video analytics service for detecting open parking spaces in urban environments](https://pdfs.semanticscholar.org/1b1a/c84a90c66f94ccf9cdab833fcdd2bd85af79.pdf). Proc. of IEEE/ACM Symposium on Edge Computing (SEC 2017)
